@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ role }} Interview</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <a href="{{ url_for('roles') }}" class="home-icon-floating" title="Back to Roles">
+    🏠
+</a>
+
+    <h2>{{ role }} Interview Practice</h2>
+
+    <!-- SINGLE FORM (IMPORTANT) -->
+    <form method="POST">
+
+        <label>Select a Question</label>
+        <select name="question" required>
+            {% for q in questions %}
+                <option value="{{ q }}" {% if q == selected_question %}selected{% endif %}>
+                    {{ q }}
+                </option>
+            {% endfor %}
+        </select>
+
+        <label>Your Answer</label>
+        <textarea name="answer" rows="5">{{ user_answer }}</textarea>
+
+        <div style="display:flex; gap:10px; margin-top:10px;">
+            <button type="submit" name="action" value="evaluate">
+                Evaluate Answer
+            </button>
+
+            <button type="submit" name="action" value="generate" style="background:#16a34a;">
+                Generate AI Question
+            </button>
+        </div>
+    </form>
+
+    {% if user_answer %}
+    <div class="feedback-box">
+        <h4>Your Answer</h4>
+        <p>{{ user_answer }}</p>
+    </div>
+    {% endif %}
+
+    {% if feedback %}
+    <div class="feedback-container">
+
+        <div class="score-card">
+            <h3>Interview Score</h3>
+            <span>{{ feedback.score }}</span>
+        </div>
+
+        <div class="feedback-box">
+            <h4>Strengths</h4>
+            <ul>
+                {% for s in feedback.strengths %}
+                    <li>{{ s }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="feedback-box">
+            <h4>Areas to Improve</h4>
+            <ul>
+                {% for i in feedback.improvements %}
+                    <li>{{ i }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="feedback-box">
+            <h4>Improved Answer</h4>
+            <p>{{ feedback.improved_answer }}</p>
+        </div>
+
+        <div class="feedback-box tip-box">
+            <h4>Tip</h4>
+            <p>{{ feedback.tip }}</p>
+        </div>
+
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>

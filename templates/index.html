@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>InterviewMate AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container hero-container">
+    <h1 class="hero-title">InterviewMate AI</h1>
+    
+    <p class="subtitle">Practice smarter. Interview better.</p>
+
+
+
+    <p class="subtitle">
+        Practice role-based interview questions and get instant AI-driven feedback.
+        Improve your answers, confidence, and ace your interviews!
+    </p>
+
+    <a href="{{ url_for('roles') }}" class="primary-btn">Start Practice</a>
+
+    <div class="hero-cards">
+        
+        <div class="hero-card">
+            <h3>Software Developer</h3>
+            <p>Sharpen your coding & design skills with role-specific questions.</p>
+        </div>
+        <div class="hero-card">
+            <h3>Data Analyst</h3>
+            <p>Practice SQL, data interpretation & analytical thinking.</p>
+        </div>
+        <div class="hero-card">
+            <h3>HR / Managerial</h3>
+            <p>Boost your communication, leadership & situational answers.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

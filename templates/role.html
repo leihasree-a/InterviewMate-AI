@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Select Role</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="role-page">
+
+<div class="container">
+    <h1>Select Your Interview Role</h1>
+    
+
+    <div class="role-grid">
+        <a href="{{ url_for('interview', role='software') }}" class="role-card">
+            Software Developer
+        </a>
+
+        <a href="{{ url_for('interview', role='data-analyst') }}" class="role-card">
+            Data Analyst
+        </a>
+
+        <a href="{{ url_for('interview', role='hr') }}" class="role-card">
+            HR / Managerial
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

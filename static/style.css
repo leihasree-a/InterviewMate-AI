@@ -1,0 +1,340 @@
+/*  Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/*  Page */
+body {
+    background: #f6f8fb;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+/*  Container*/
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #195b9e;
+}
+
+h2 {
+    margin-bottom: 20px;
+    border-bottom: 2px solid #020a1a;
+    padding-bottom: 10px;
+}
+
+/*  Form */
+label {
+    font-weight: 600;
+    margin-top: 12px;
+    display: block;
+}
+
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 15px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/*  Buttons  */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #4338ca;
+}
+
+/* Feedback Container */
+.feedback-container {
+    margin-top: 30px;
+    display: grid;
+    gap: 15px;
+}
+
+/* Feedback Box */
+.feedback-box {
+    background: #f9fafb;
+    padding: 16px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+
+    
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.feedback-box h4 {
+    margin-bottom: 8px;
+    color: #1e293b;
+}
+
+.feedback-box p,
+.feedback-box li {
+    margin: 4px 0;
+    line-height: 1.6;
+
+    
+    white-space: normal;
+    word-break: break-word;
+}
+
+/*  Lists */
+.feedback-box ul {
+    padding-left: 20px;
+}
+
+.feedback-box li {
+    margin-bottom: 6px;
+}
+
+/* Score Card */
+.score-card {
+    text-align: center;
+    background: #eef2ff;
+    padding: 18px;
+    border-radius: 10px;
+}
+
+.score-badge {
+    font-size: 26px;
+    font-weight: bold;
+    color: #4f46e5;
+}
+
+/* Tip Box */
+.tip-box {
+    background: #ecfeff;
+    border-left-color: #0891b2;
+}
+
+/*  AI Question Text  */
+.question-text {
+    font-weight: 600;
+    line-height: 1.7;
+
+   
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: break-word;
+}
+
+
+.role-page .container {
+    max-width: 1100px;
+    text-align: center;
+}
+
+.role-page .role-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.role-page .role-card {
+    padding: 30px;
+    background-color: #0f5aa0ad;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #1f2933;
+    font-size: 18px;
+    font-weight: 500;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.role-page .role-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+/* Hero Section */
+.hero-container {
+    text-align: center;
+    padding: 60px 30px;
+    background: linear-gradient(135deg, #191b0b, #04204d,#2e1005);
+    color:#8fb3ed;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hero-container h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.hero-container .subtitle {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #fff;
+    color: hsl(32, 87%, 18%);
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    background-color: #e0e7ff;
+    color: #38ca58;
+}
+
+/* Hero Cards */
+.hero-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.hero-title {
+    font-size: 42px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #a5b4fc, #6366f1, #22d3ee);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.hero-card {
+    background: #ffffff;
+    color: #0f5198;
+    border-radius: 12px;
+    padding: 20px 25px;
+    width: 220px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hero-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.hero-card h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #2621b8;
+}
+
+.hero-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4b6357;
+}
+/*  Dark Gradient Background  */
+body {
+    background: radial-gradient(
+        1200px circle at top,
+        #1f2933 0%,
+        #0f172a 40%,
+        #020617 100%
+    );
+    color: #e5e7eb;
+}
+
+.feedback-box p,
+.feedback-box li {
+    color: #111827;   
+    font-weight: 500;
+}
+
+/* Headings inside feedback */
+.feedback-box h4 {
+    color: #020617;
+    font-weight: 600;
+}
+
+
+/* Score card container */
+.score-card {
+    background: linear-gradient(135deg, #4f46e5, #6366f1);
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Score heading */
+.score-card h3 {
+    color: #e0e7ff;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Actual score value */
+.score-card span {
+    display: block;
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;     
+}
+
+label {
+    color: #080635e2;   
+    font-weight: 600;
+}
+.home-icon-floating {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: #1f2933;
+    color: #ffffff;
+    padding: 10px 14px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-size: 35px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.home-icon-floating:hover {
+    background: #4f46e5;
+}
+.subtitle {
+    font-style: italic;
+    font-size: 25px;
+    font-weight: 500;
+    color: #8fb3ed;
+    letter-spacing: 0.3px;
+}
+
+        
